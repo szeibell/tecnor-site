@@ -1427,6 +1427,13 @@
   main > .qs-cta-zone{padding-top:40px;}
   @media (max-width:760px){main > section:has(+ .qs-cta-zone){padding-bottom:24px;}main > .qs-cta-zone{padding-top:24px;}}
 
+  /* ---- caixa recortada na ficha (Visconti) ---- */
+  .ci-ficha-box{position:relative;margin:0 0 44px;padding:0 6px;}
+  .ci-ficha-box::after{content:"";position:absolute;left:12%;right:12%;bottom:-14px;height:34px;border-radius:50%;
+    background:radial-gradient(50% 50% at 50% 50%,rgba(5,11,30,.28),rgba(5,11,30,0) 70%);z-index:0;}
+  .ci-ficha-box img{position:relative;z-index:1;display:block;width:100%;height:auto;transition:transform .8s var(--ease);}
+  .ci-ficha:hover .ci-ficha-box img{transform:translateY(-4px);}
+
   .cs-card.pop{animation:nwIn .6s var(--ease) both;animation-delay:calc(var(--k,0) * 70ms);}
   .marquee-wrap{background:var(--navy-900);padding:30px 0 34px;text-align:center;}
   .marquee-label{color:var(--gray-500);font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin-bottom:20px;}
