@@ -1458,6 +1458,8 @@
   .ci-top > div:first-child{position:relative;z-index:2;}
   .ci-media.cut.wide.blend{position:relative;z-index:1;}
   .ci-media.cut.wide.blend > img{width:185%;margin-left:-38%;}
+  .ci-media.cut.wide.blend.nomask > img{-webkit-mask-image:none;mask-image:none;}
+  @media (max-width:1020px){.ci-media.cut.wide.blend > img{width:135%;margin-left:-17.5%;}}
 
   .cs-card.pop{animation:nwIn .6s var(--ease) both;animation-delay:calc(var(--k,0) * 70ms);}
   .marquee-wrap{background:var(--navy-900);padding:30px 0 34px;text-align:center;}
