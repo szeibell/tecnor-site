@@ -1434,6 +1434,20 @@
   .ci-ficha-box img{position:relative;z-index:1;display:block;width:100%;height:auto;transition:transform .8s var(--ease);}
   .ci-ficha:hover .ci-ficha-box img{transform:translateY(-4px);}
 
+  /* ---- banner com foto larga (Visconti) ---- */
+  .ci-media.cut.wide{margin-bottom:-40px;}
+  .ci-media.cut.wide > img{width:140%;max-width:none;max-height:none;margin-left:-22%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.45));}
+  .ci-media.cut.wide::after{left:14%;right:14%;bottom:18px;height:70px;background:radial-gradient(50% 60% at 50% 50%,rgba(21,80,255,.5),rgba(21,80,255,0) 70%);}
+  @media (max-width:1020px){.ci-media.cut.wide{margin:0 auto -30px;max-width:640px;}.ci-media.cut.wide > img{width:125%;margin-left:-12.5%;}}
+
+  /* ---- selo com logo do cliente em todos os blocos ---- */
+  .cs-thumb > .cs-logo-badge,.ci-media > .cs-logo-badge{position:absolute;right:16px;bottom:16px;left:auto;top:auto;z-index:3;height:44px;width:auto;max-width:46%;
+    object-fit:contain;padding:8px 14px;border-radius:12px;background:rgba(5,11,30,.82);backdrop-filter:blur(6px);box-sizing:border-box;filter:none;opacity:1;transform:none !important;}
+  .ci-media > .cs-logo-badge{height:54px;right:20px;bottom:20px;padding:10px 16px;}
+  .cs-thumb.cut > .cs-logo-badge{padding:8px 14px;}
+  .cs-thumb.cut > img.cs-logo-badge{position:absolute;padding:8px 14px;filter:none;object-position:50% 50%;}
+  .ci-media.cut > img.cs-logo-badge{display:none;}
+
 </style>
 </head>
 <body>
